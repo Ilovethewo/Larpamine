@@ -76,7 +76,7 @@
 "Button_Continue" = "Continua";
 
 // Duplicate Apps Errors
-"Duplicate_Apps_Error_Dopamine_App" = "Ci sono diverse app con lo stesso identificatore \"%@\" dentro la cartella delle applicazioni (\"%@\"). Impossibile continuare.";
+"Duplicate_Apps_Error_Larpamine_App" = "Ci sono diverse app con lo stesso identificatore \"%@\" dentro la cartella delle applicazioni (\"%@\"). Impossibile continuare.";
 "Duplicate_Apps_Error_User_App" = "Le app con l'identificatore %@ esiste nella cartella delle applicazioni (\"%@\") ma sono anche installare separatamente nel sistema. Impossibile continuare.";
 "Duplicate_Apps_Error_Icon_Cache" = "L'app con l'identificatore \"%@\" esiste nella cartella delle applicazioni (\"%@\") ma è anche registrata nella cache icone con un path diverso (\"%@\"). Impossibile continuare.";
 
