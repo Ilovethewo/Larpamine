@@ -6,4 +6,8 @@ A rootless semi-untethered jailbreak for iOS 15.0 - 17.3.1 (arm64e), iOS 15.0 - 
 
 Please note that all issues related to version support will be deleted without response.
 
-Official website / download: https://ellekit.space/dopamine/
+Upstream project: https://github.com/opa334/Dopamine
+
+Upstream website: https://ellekit.space/dopamine/
+
+Larpamine source: https://github.com/Ilovethewo/Larpamine
